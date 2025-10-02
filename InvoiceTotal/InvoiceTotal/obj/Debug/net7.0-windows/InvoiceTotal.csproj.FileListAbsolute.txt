@@ -1,0 +1,17 @@
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.frmInvoiceTotal.resources
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.frmSalesTax.resources
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.csproj.GenerateResource.cache
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.GeneratedMSBuildEditorConfig.editorconfig
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.AssemblyInfoInputs.cache
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.AssemblyInfo.cs
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.csproj.CoreCompileInputs.cache
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.exe
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.deps.json
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.runtimeconfig.json
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.dll
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.pdb
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.dll
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\refint\InvoiceTotal.dll
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.pdb
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.genruntimeconfig.cache
+H:\Review Exercises\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\ref\InvoiceTotal.dll
